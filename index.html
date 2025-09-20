@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SK Furnitures & Interior Decoration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Professional Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Roboto:wght@900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-links">
+        <a href="#hero" class="active">Home</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a href="#map">Location</a>
+      </div>
+      <form id="nav-search-form" autocomplete="off" onsubmit="event.preventDefault();">
+        <input type="text" id="searchInput" placeholder="Search gallery...">
+        <div id="search-suggestions"></div>
+      </form>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <h1>SK Furnitures & Interior Decoration</h1>
+      <p>Transform your living space with custom furniture and design.</p>
+      <a href="#contact">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- Services Section with REAL Images -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="tvstand.jpg" alt="TV Stand Decor">
+        <div class="service-info">
+          <div class="service-title">TV Stand Decor</div>
+          <div class="service-desc">Modern & stylish TV stands tailored to your living room.</div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="bed.jpg" alt="Bedroom Decor">
+        <div class="service-info">
+          <div class="service-title">Bedroom Decor</div>
+          <div class="service-desc">Beds, wardrobes, mirrors, and more for relaxing spaces.</div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="img1.jpg" alt="Sofa Chairs">
+        <div class="service-info">
+          <div class="service-title">Sofa Chairs</div>
+          <div class="service-desc">Comfortable sofas in vibrant designs and colors.</div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="kit.jpg" alt="Kitchen Decor">
+        <div class="service-info">
+          <div class="service-title">Kitchen Decor</div>
+          <div class="service-desc">Cabinets & cupboards for smart, beautiful kitchens.</div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="table.jpg" alt="Table Set">
+        <div class="service-info">
+          <div class="service-title">Table Set</div>
+          <div class="service-desc">Dining sets and tables for every need.</div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="rack.jpg" alt="Shoe Rack">
+        <div class="service-info">
+          <div class="service-title">Shoe Rack</div>
+          <div class="service-desc">Organize shoes with style and functionality.</div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="hall.jpg" alt="Hall Decor">
+        <div class="service-info">
+          <div class="service-title">Hall Decor</div>
+          <div class="service-desc">Decorative solutions for halls and corridors.</div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="slide.jpg" alt="Sliding Doors">
+        <div class="service-info">
+          <div class="service-title">Sliding Doors</div>
+          <div class="service-desc">Windows frames & sliding doors, glass & more.</div>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="tile.jpg" alt="Tiles">
+        <div class="service-info">
+          <div class="service-title">Floor & Wall Tiles</div>
+          <div class="service-desc">Tiles for walls, floors, and every space in your building.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item" id="gallery-modern-tv-stand" data-title="Modern TV Stand">
+        <video controls poster="img1.jpg">
+          <source src="vid2.mp4" type="video/mp4">
+        </video>
+        <div>Modern TV Stand</div>
+      </div>
+      <div class="gallery-item" id="gallery-bedroom-design" data-title="Bedroom Design">
+        <video controls poster="img2.jpg">
+          <source src="vid1.mp4" type="video/mp4">
+        </video>
+        <div>Bedroom Design</div>
+      </div>
+      <div class="gallery-item" id="gallery-kitchen-cabinet" data-title="Kitchen Cabinet">
+        <video controls poster="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        </video>
+        <div>Kitchen Cabinet</div>
+      </div>
+      <div class="gallery-item" id="gallery-sofa-chairs" data-title="Sofa Chairs">
+        <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=800&q=80" alt="Sofa Chairs" />
+        <div>Sofa Chairs</div>
+      </div>
+      <div class="gallery-item" id="gallery-sliding-doors" data-title="Sliding Doors">
+        <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80" alt="Sliding Doors" />
+        <div>Sliding Doors</div>
+      </div>
+      <div class="gallery-item" id="gallery-floor-tiles" data-title="Floor Tiles">
+        <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=800&q=80" alt="Floor Tiles" />
+        <div>Floor Tiles</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section id="contact">
+    <div class="form-wrapper">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" name="name" required>
+        <input type="email" placeholder="Your Email" name="email" required>
+        <textarea placeholder="Your Message" name="message" required rows="4"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section id="map">
+    <h2>Our Location</h2>
+    <iframe src="https://www.google.com/maps?q=Accra,+Ghana&output=embed"></iframe>
+  </section>
+
+  <!-- WhatsApp Chat Icon: Large, floating, official logo only -->
+  <a href="https://wa.me/233598727868" target="_blank" id="whatsapp-chat" title="Chat on WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+         alt="WhatsApp" width="64" height="64">
+  </a>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      <strong>Contact:</strong> 0598727868 &nbsp;|&nbsp; ssarkodie390@gmail.com &nbsp;|&nbsp; TikTok: SarkodieStephen &nbsp;|&nbsp; Facebook: SK furniture
+    </div>
+    <div>© 2025 SK Furnitures & Interior Decoration</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
